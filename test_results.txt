@@ -1,0 +1,24 @@
+PASS: boundary 0
+PASS: boundary 29.9
+PASS: boundary 30
+PASS: boundary 39.9
+PASS: boundary 40
+PASS: boundary 49.9
+PASS: boundary 50
+PASS: boundary 59.9
+PASS: boundary 60
+PASS: boundary 79.9
+PASS: boundary 80
+PASS: boundary 150
+PASS: mixed readings
+PASS: overheating override
+PASS: next batch resets flag
+PASS: stop before batch
+PASS: stop mid batch
+PASS: negative input
+PASS: above range
+PASS: alphabetic input
+PASS: NaN
+PASS: infinity
+PASS: end of input
+23/23 tests passed
